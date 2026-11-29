@@ -1,4 +1,5 @@
 namespace Exc;
+using Enums;
 using Utils;
 
 public static class Exc1 
