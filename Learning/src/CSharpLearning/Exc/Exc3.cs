@@ -74,7 +74,7 @@ public static class Exc3
 
     static async Task SerializeToFile(string baseDir, DeviceDto[] devices, CancellationToken ct = default) 
     {
-        // Directory.CreateDirectory(baseDir); // just in case
+        Directory.CreateDirectory(baseDir); // just in case
         string jsonFile = Path.Combine(baseDir, DEVICES_FILENAME);
 
         var writeOptions = new JsonSerializerOptions
