@@ -2,7 +2,7 @@ namespace Exc;
 using Enums;
 using Utils;
 
-public static class Exc1 
+public class Exc1 : ExcBase
 {
     private static readonly LogLevel[] Levels = Enum.GetValues<LogLevel>();
     private static readonly string SUMMARY_FILENAME = 
@@ -10,7 +10,7 @@ public static class Exc1
     private static readonly string LOG_FILENAME = 
         Environment.GetEnvironmentVariable("LOG_FILENAME") ?? "app.log";
 
-    public static async Task RunAsync(string baseDir, CancellationToken ct = default) 
+    public override async Task RunAsync(string baseDir, CancellationToken ct = default) 
     {
         Console.WriteLine("Exec 1");
 

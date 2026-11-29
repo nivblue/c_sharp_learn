@@ -25,7 +25,7 @@ public record DeviceDto
     public string? Notes { get; init; }
 }
 
-public static class Exc3
+public class Exc3 : ExcBase
 {
     private static readonly double MIN_READING = 20.0;
     private static readonly string DEVICES_FILENAME = 
@@ -36,7 +36,7 @@ public static class Exc3
     // 2. Configure JsonSerializerOptions (case-insensitive + JsonStringEnumConverter)
     // 3. Deserialize rawJson, filter Active devices with Reading > 20.0
     // 4. Serialize filtered list asynchronously to ./data/active_devices.json (indented, camelCase, ignore nulls)
-    public static async Task RunAsync(string baseDir, CancellationToken ct = default) 
+    public override async Task RunAsync(string baseDir, CancellationToken ct = default) 
     {
         string rawJson = """
         [

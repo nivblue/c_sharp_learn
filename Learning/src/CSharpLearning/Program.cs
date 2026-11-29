@@ -6,13 +6,15 @@ using Utils;
 Console.WriteLine("Starting...");
 var baseDir = Path.Combine(AppContext.BaseDirectory, "data");
 
-// Console.WriteLine("Exc 1: ");
-// await Exc1.RunAsync(baseDir);
+IExc[] exercies = 
+[
+    new Exc1(),
+    new Exc2(),
+    new Exc3()
+];
 
-// Console.WriteLine("Exc 2: ");
-// await Exc2.RunAsync(baseDir);
-
-Console.WriteLine("Exc 3: ");
-await Exc3.RunAsync(baseDir);
-
+foreach(var exc in exercies.Where(e => e.IsRun))
+{
+    await exc.RunAsync(baseDir);
+}
 Console.WriteLine("Ended!");

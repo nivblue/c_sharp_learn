@@ -1,7 +1,7 @@
 namespace Exc;
 using Utils;
 
-public static class Exc2
+public class Exc2 : ExcBase
 {
     private static readonly int MAX_FILE_SIZE = 500;
     private static readonly string REPORT_FILENAME =
@@ -13,7 +13,7 @@ public static class Exc2
             ".csv"
         };
 
-    public static async Task RunAsync(string baseDir, CancellationToken ct = default) 
+    public override async Task RunAsync(string baseDir, CancellationToken ct = default) 
     {
         Console.WriteLine("Exec 2");
 
