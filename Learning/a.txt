@@ -1,0 +1,24 @@
+/*
+
+Ready for Exercise 03: Strongly-Typed JSON & Stream Serialization (Ex03_JsonSerialization)
+This shifts to System.Text.Json, which you will rely on exclusively in an offline .NET environment without NuGet access.
+
+Goal:
+
+Map the snake_case JSON payload below into a C# record using [JsonPropertyName] and JsonStringEnumConverter (so "Active" / "Offline" parse into a C# enum).
+
+Deserialize with PropertyNameCaseInsensitive = true.
+
+Filter items where Status == DeviceStatus.Active and Reading > 20.0.
+
+Stream-serialize the filtered list to ./data/active_devices.json using await using var fs = File.Create(...) and await JsonSerializer.SerializeAsync(...) with:
+
+WriteIndented = true
+
+PropertyNamingPolicy = JsonNamingPolicy.CamelCase
+
+DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
+
+Read ./data/active_devices.json back and print it to the console to verify the output shape.
+
+*/
