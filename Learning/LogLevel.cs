@@ -1,4 +1,4 @@
-enum LogLevel 
+public enum LogLevel 
 {
     DEBUG,
     INFO,

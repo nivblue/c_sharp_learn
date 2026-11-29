@@ -1,0 +1,17 @@
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/bin/Debug/net11.0/Learning
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/bin/Debug/net11.0/Learning.deps.json
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/bin/Debug/net11.0/Learning.runtimeconfig.json
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/bin/Debug/net11.0/Learning.runtimeconfig.dev.json
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/bin/Debug/net11.0/Learning.dll
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/bin/Debug/net11.0/Learning.pdb
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/obj/Debug/net11.0/Learning.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/obj/Debug/net11.0/Learning.AssemblyInfoInputs.cache
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/obj/Debug/net11.0/Learning.AssemblyInfo.cs
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/obj/Debug/net11.0/Learning.csproj.CoreCompileInputs.cache
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/obj/Debug/net11.0/Learning.sourcelink.json
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/obj/Debug/net11.0/Learning.dll
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/obj/Debug/net11.0/refint/Learning.dll
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/obj/Debug/net11.0/Learning.pdb
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/obj/Debug/net11.0/Learning.genruntimeconfig.cache
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/obj/Debug/net11.0/ref/Learning.dll
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/obj/Debug/net11.0/Learning.csproj.Up2Date

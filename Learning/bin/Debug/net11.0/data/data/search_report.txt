@@ -1,0 +1,3 @@
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/bin/Debug/net11.0/data/data/subB/metrics.csv: 10 errors
+/Users/nivblumenfeld/repos/learn/c_sharp_learn/Learning/bin/Debug/net11.0/data/data/subA/nested/service.log: 10 errors
+Total ERROR lines: 20
