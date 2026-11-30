@@ -10,7 +10,8 @@ IExc[] exercies =
 [
     new Exc1(),
     new Exc2(),
-    new Exc3()
+    new Exc3(),
+    new Exc4 { IsRun = true }
 ];
 
 foreach(var exc in exercies.Where(e => e.IsRun))
