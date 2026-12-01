@@ -4,5 +4,7 @@ namespace MyWebApiLearning.Services;
 
 public interface IWeatherService
 {
-    IEnumerable<WeatherForecast> GetWeatherReport(CancellationToken cancellationToken);
+    Task<WeatherDto?> GetWeatherReportDemo(CancellationToken cancellationToken = default);
+    
+    Task<WeatherDto?> GetWeatherReport(double latitude, double longitude, CancellationToken cancellationToken = default);
 }
