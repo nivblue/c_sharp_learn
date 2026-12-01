@@ -10,11 +10,6 @@ public sealed class WeatherService : IWeatherService
     {
         _retriver = weatherRetriver;
     }
-
-    private static readonly string[] Summaries =
-    [
-        "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
-    ];
     
     public async Task<WeatherDto?> GetWeatherReportDemo(CancellationToken cancellationToken = default)
     {
