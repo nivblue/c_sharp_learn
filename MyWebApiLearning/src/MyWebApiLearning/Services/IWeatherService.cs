@@ -6,5 +6,5 @@ public interface IWeatherService
 {
     Task<WeatherResponse> GetWeatherReportDemo(CancellationToken cancellationToken = default);
     
-    Task<WeatherResponse> GetWeatherReport(double latitude, double longitude, int forecast_days, CancellationToken cancellationToken = default);
+    Task<WeatherResponse> GetWeatherReport(double latitude, double longitude, int forecastDays, CancellationToken cancellationToken = default);
 }

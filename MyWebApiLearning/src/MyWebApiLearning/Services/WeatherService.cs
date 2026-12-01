@@ -19,27 +19,27 @@ public sealed class WeatherService : IWeatherService
         // lat = 32.0853 longitude=34.7818
         double latitude = 32.0853;
         double longitude = 34.7818;
-        int forecast_days = 7;
-        return await GetWeatherReport(latitude, longitude, forecast_days, cancellationToken);
+        int forecastDays = 7;
+        return await GetWeatherReport(latitude, longitude, forecastDays, cancellationToken);
     }
     
-    public async Task<WeatherResponse> GetWeatherReport(double latitude, double longitude, int forecast_days, CancellationToken cancellationToken = default)
+    public async Task<WeatherResponse> GetWeatherReport(double latitude, double longitude, int forecastDays, CancellationToken cancellationToken = default)
     {   
-        WeatherDto weather = await _retriver.GetWeather(latitude, longitude, forecast_days, cancellationToken);
+        WeatherDto weather = await _retriver.GetWeather(latitude, longitude, forecastDays, cancellationToken);
 
         _logger.LogInformation("Received weather {weather}", JsonSerializer.Serialize(weather));
 
         return ConvertToWeatherResponse(weather);
     }
 
-    private WeatherResponse ConvertToWeatherResponse(WeatherDto weather)
+    private static WeatherResponse ConvertToWeatherResponse(WeatherDto weather)
     {
         Daily dailyForecasts = weather.Daily;
 
         // change to request forecast - make a validation out of it
-        int forecast_days = dailyForecasts.Time.Length;
-        Forecast[] forecasts = new Forecast[forecast_days];
-        for (int i = 0; i < forecast_days; i++)
+        int forecastDays = dailyForecasts.Time.Length;
+        Forecast[] forecasts = new Forecast[forecastDays];
+        for (int i = 0; i < forecastDays; i++)
         {
             forecasts[i] = new Forecast
             {

@@ -16,12 +16,15 @@ public sealed record CoordinatesQuery(
 public sealed class WeatherForecastController : ControllerBase
 {
     private readonly IWeatherService _service;
+    private readonly ILogger<WeatherForecastController> _logger;
 
     public WeatherForecastController(
-        IWeatherService weatherService
+        IWeatherService weatherService,
+        ILogger<WeatherForecastController> logger
     )
     {
         _service = weatherService;
+        _logger = logger;
     }
 
     [HttpGet("GetWeatherForecastDemo")]
@@ -33,8 +36,10 @@ public sealed class WeatherForecastController : ControllerBase
 
             return Ok(weather);
         }
-        catch
+        catch (Exception ex)
         {
+            _logger.LogError("Caught Exception {ex}", ex);
+
             return Problem(
                 title: "Upstream weather data unavailable",
                 statusCode: StatusCodes.Status500InternalServerError
@@ -49,18 +54,18 @@ public sealed class WeatherForecastController : ControllerBase
     {
         try 
         {
-            var (latitude, longitude, forecast_days) = query;
-
             var weather = await _service.GetWeatherReport(
                 query.Latitude!.Value,
                 query.Longitude!.Value,
-                forecast_days,
+                query.ForecastDays,
                 cancellationToken);
 
             return Ok(weather);
         }
-        catch
+        catch (Exception ex)
         {
+            _logger.LogError("Caught Exception {ex}", ex);
+
             return Problem(
                 title: "Upstream weather data unavailable",
                 statusCode: StatusCodes.Status500InternalServerError
