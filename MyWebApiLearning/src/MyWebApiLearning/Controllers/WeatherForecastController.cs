@@ -38,7 +38,13 @@ public sealed class WeatherForecastController : ControllerBase
         }
         catch (Exception ex)
         {
-            _logger.LogError("Caught Exception {ex}", ex);
+            _logger.LogError(
+                ex,
+                "Failed to fetch weather for ({Latitude}, {Longitude}) for {ForecastDays} days",
+                query.Latitude,
+                query.Longitude,
+                query.ForecastDays
+            );
 
             return Problem(
                 title: "Upstream weather data unavailable",
@@ -64,7 +70,13 @@ public sealed class WeatherForecastController : ControllerBase
         }
         catch (Exception ex)
         {
-            _logger.LogError("Caught Exception {ex}", ex);
+            _logger.LogError(
+                ex,
+                "Failed to fetch weather for ({Latitude}, {Longitude}) for {ForecastDays} days",
+                query.Latitude,
+                query.Longitude,
+                query.ForecastDays
+            );
 
             return Problem(
                 title: "Upstream weather data unavailable",
