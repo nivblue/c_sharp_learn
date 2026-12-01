@@ -6,59 +6,59 @@ namespace MyWebApiLearning.Models;
 public sealed record DailyUnits
 {
     [JsonPropertyName("time")]
-    public string? time;
-
-    [JsonPropertyName("temperature_2m_max")]
-    public string? temperature_2m_max { get; init; }
+    public string? Time { get; init; }
 
     [JsonPropertyName("temperature_2m_min")]
-    public string? temperature_2m_min { get; init; }
+    public string? Temperature2mMin { get; init; }
+
+    [JsonPropertyName("temperature_2m_max")]
+    public string? Temperature2mMax { get; init; }
 
     [JsonPropertyName("weathercode")]
-    public string? weathercode { get; init; }
+    public string? WeatherCode { get; init; }
 }
 
 public sealed record Daily
 {
     [JsonPropertyName("time")]
-    public required string[] time { get; init; }
-    
-    [JsonPropertyName("temperature_2m_max")]
-    public required double[] temperature_2m_max { get; init; }
+    public required string[] Time { get; init; }
 
     [JsonPropertyName("temperature_2m_min")]
-    public required double[] temperature_2m_min { get; init; }
+    public required double[] Temperature2mMin { get; init; }
+    
+    [JsonPropertyName("temperature_2m_max")]
+    public required double[] Temperature2mMax { get; init; }
 
     [JsonPropertyName("weathercode")]
-    public required int[] weathercode { get; init; }
+    public required int[] WeatherCode { get; init; }
 }
 
 public sealed record WeatherDto
 {
     [JsonPropertyName("latitude")]
-    public double latitude { get; init; }
+    public double Latitude { get; init; }
     
     [JsonPropertyName("longitude")]
-    public double longitude { get; init; }
+    public double Longitude { get; init; }
 
     [JsonPropertyName("generationtime_ms")]
-    public double generationtimeMs { get; init; }
+    public double GenerationtimeMs { get; init; }
 
     [JsonPropertyName("utc_offset_seconds")]
-    public int utc_offset_seconds { get; init; }
+    public int UtcOffsetSeconds { get; init; }
 
     [JsonPropertyName("timezone")]
-    public string? timezone { get; init; }
+    public string? TimeZone { get; init; }
 
     [JsonPropertyName("timezone_abbreviation")]
-    public string? timezone_abbreviation { get; init; }
+    public string? TimezoneAbbreviation { get; init; }
 
     [JsonPropertyName("elevation")]
-    public double elevation { get; init; }
+    public double Elevation { get; init; }
 
     [JsonPropertyName("daily_units")]
-    public required DailyUnits daily_units { get; init; }
+    public required DailyUnits DailyUnits { get; init; }
 
     [JsonPropertyName("daily")]
-    public required Daily daily { get; init; }
+    public required Daily Daily { get; init; }
 }
